@@ -1,3 +1,4 @@
+// My first Typescript cohort introduction
 interface CohortMember {
     name: string;
     location: string;
